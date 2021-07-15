@@ -1,1 +1,1 @@
-Welcome to the SORMAS-DHIS wiki!
+[SORMAS DHIS2 ADAPTER USER MANUAL](https://github.com/hzi-braunschweig/SORMAS-DHIS/blob/master/User%20Manual.pdf)
